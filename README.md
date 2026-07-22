@@ -6,9 +6,6 @@ KyuLive（九州大学 Live交流社／九州大学 ライブ交流会）的当�
 
 - `KyuLive_中文对内转型说明.md`
 - `KyuLive_中文对外宣传说明.md`
-- `KyuLive_中文招新海报_v1.0.png`
-- `KyuLive_中文招新海报_v1.1_二维码预留.png`
-- `KyuLive_中文招新海报_v1.2_二维码预留.png`
 - `KyuLive_中文招新海报_v1.3_二维码预留.png`
 
 ## 日本語素材
@@ -17,10 +14,6 @@ KyuLive（九州大学 Live交流社／九州大学 ライブ交流会）的当�
 - `KyuLive_日本語円形ロゴ_v1.0.png`
 - `KyuLive_日本語円形ロゴ_透過_v1.0.png`
 - `KyuLive_日本語旗_v1.0.png`
-- `KyuLive_日本語募集ポスター_v1.0_LINE_QR枠.png`
-- `KyuLive_日本語募集ポスター_v1.1_LINE_QR枠.png`
-- `KyuLive_日本語募集ポスター_v1.2_LINE_QR枠.png`
-- `KyuLive_日本語募集ポスター_v2.0_LINE_QR枠.png`
 - `KyuLive_日本語募集ポスター_v2.1_LINE_QR枠.png`
 
 ## 当前采用版本
@@ -32,3 +25,5 @@ KyuLive（九州大学 Live交流社／九州大学 ライブ交流会）的当�
 - 日语海报：`KyuLive_日本語募集ポスター_v2.1_LINE_QR枠.png`
 
 二维码位置为预留框，发布前请替换为实际微信群或 LINE 群二维码。
+
+仓库仅保留当前采用版本，不存放旧版海报。
